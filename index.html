@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상요소선택자</title>
+    <style>
+        p::before{
+            content: 'before';
+            color: blue;
+        }
+        ul li:nth-child(1){
+            color: red;
+        }
+         ul li:nth-child(2){
+            color: orange;
+         }
+          ul li:nth-child(3){
+            color: yellow;
+          }
+           ul li:nth-child(4){
+            color: green;
+           }
+    </style>
+</head>
+<body>
+    <p>비포는 콘텐츠 앞, 에프터는 콘텐츠 뒤</p>
+    <ul>
+        <li>menu1</li>
+        <li>mene2</li>
+        <li>mene3</li>
+        <li>mene4</li>
+    </ul>
+    <!-- before, after는 가상요소이자 인라인 영역 content를 줘야함
+     nth- child(2n+1) 홀수 (2n) 짝수-->
+</body>
+</html>
